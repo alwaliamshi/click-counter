@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/click-counter/static/css/main.3f02ac6a.css",
+    "main.js": "/click-counter/static/js/main.a4787733.js",
+    "index.html": "/click-counter/index.html",
+    "main.3f02ac6a.css.map": "/click-counter/static/css/main.3f02ac6a.css.map",
+    "main.a4787733.js.map": "/click-counter/static/js/main.a4787733.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3f02ac6a.css",
+    "static/js/main.a4787733.js"
+  ]
+}
